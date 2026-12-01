@@ -9,6 +9,7 @@ import Analytics from './pages/Analytics';
 import WorkshopDashboard from './pages/WorkshopDashboard';
 import Builder from './pages/BuilderPage';
 import PublicQuiz from './pages/PublicQuiz';
+import CompleteDiagnosticEntry from './pages/CompleteDiagnosticEntry';
 import CareerQuiz from './pages/CareerQuiz';
 import Contacts from './pages/Contacts';
 import Placeholder from './pages/Placeholder';
@@ -64,6 +65,7 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
         <Route path="/settings" element={<Admin><Settings/></Admin>}/>
         <Route path="/d/ficha-aluno-workshop" element={<CareerQuiz standalone/>}/>
         <Route path="/d/masterclass-21-novembro" element={<CareerQuiz/>}/>
+        <Route path="/d/diagnostico-completo-gpia" element={<CompleteDiagnosticEntry/>}/>
         <Route path="/d/:slug" element={<PublicQuiz/>}/>
         <Route path="*" element={<NotFound/>}/>
       </Routes>
